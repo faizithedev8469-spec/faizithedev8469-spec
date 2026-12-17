@@ -5,7 +5,7 @@ Mobile App Developer focused on building Android and Flutter applications with c
 ## About Me
 
 * 1 year of Android development experience
-* Working with Flutter for the last 8 months
+* Working with Flutter for the last 1.5 year
 * Built production-style mobile apps using Kotlin, Java, Flutter, Firebase, Room, and REST APIs
 * Comfortable with MVVM architecture and modern mobile development practices
 * Currently improving advanced Flutter and scalable app architecture skills
